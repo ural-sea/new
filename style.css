@@ -1,0 +1,30 @@
+/* Glassmorphism dark purple theme */
+:root{
+  --bg1: #080007;
+  --bg2: #2a0035;
+  --accent1: #8a2be2;
+  --accent2: #c277ff;
+  --glass: rgba(255,255,255,0.06);
+  --muted: rgba(255,255,255,0.78);
+  --card: rgba(255,255,255,0.04);
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, 'Segoe UI', Roboto, Arial, sans-serif;background:linear-gradient(180deg,var(--bg1),var(--bg2));color:#fff;-webkit-font-smoothing:antialiased;}
+.container{max-width:1200px;margin:0 auto;padding:40px;}
+.hero{min-height:80vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px;}
+.title{font-size:48px;line-height:1.02;margin:0 0 12px;color:#f6eaff;text-shadow:0 12px 40px rgba(0,0,0,0.6);}
+.lead{color:var(--muted);font-size:18px;margin-bottom:22px;}
+.btn-start{background:linear-gradient(90deg,var(--accent1),var(--accent2));border:none;padding:18px 36px;border-radius:14px;font-size:20px;color:#fff;cursor:pointer;box-shadow:0 20px 60px rgba(138,43,226,0.14);transition:transform .22s, box-shadow .22s;}
+.btn-start:hover{transform:translateY(-6px);box-shadow:0 30px 80px rgba(138,43,226,0.28);}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:18px;}
+.link-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);padding:10px 16px;border-radius:12px;cursor:pointer;}
+.options{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:18px;}
+.pill{padding:14px 22px;border-radius:999px;background:linear-gradient(90deg,var(--accent1),var(--accent2));border:none;color:white;cursor:pointer;font-size:16px;box-shadow:0 12px 30px rgba(0,0,0,0.28);transition:transform .18s;}
+.pill:hover{transform:translateY(-4px);}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));border-radius:14px;padding:18px;border:1px solid rgba(255,255,255,0.04);backdrop-filter: blur(8px);box-shadow:0 10px 30px rgba(0,0,0,0.45);}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:26px;}
+.card h3{margin:0 0 8px 0;color:#ffe6ff;font-size:18px}
+.meta{color:var(--muted);font-size:14px;margin-bottom:8px}
+.note{color:#f0dfff;font-size:14px;margin-top:10px}
+.footer{margin-top:30px;color:var(--muted);text-align:center;font-size:14px}
+@media(max-width:700px){.title{font-size:28px}.lead{font-size:15px}.btn-start{font-size:18px;padding:14px 24px}}
